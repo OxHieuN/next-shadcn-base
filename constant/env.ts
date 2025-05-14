@@ -1,0 +1,8 @@
+export const ENVS = {
+  API_URL: process.env.NEXT_PUBLIC_API_BASE_URL,
+  FIREBASE: {
+    API_KEY: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+    AUTH_DOMAIN: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+    VAPID_KEY: process.env.NEXT_PUBLIC_FIREBASE_VAPID_KEY,
+  },
+};

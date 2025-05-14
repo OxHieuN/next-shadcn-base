@@ -1,0 +1,24 @@
+{
+  "register_new_account": "Vous n'avez pas de compte ?",
+  "sign_up": "S'inscrire",
+  "sign_in": "Se connecter",
+  "email": "EMAIL",
+  "email_placeholder": "E-mail",
+  "password": "MOT DE PASSE",
+  "password_placeholder": "Mot de passe",
+  "forgot_password": "Mot de passe oublié",
+  "sign_up_with": "S'inscrire avec",
+  
+  "email_required": "L'email est requis",
+  "invalid_email": "Email invalide",
+  "password_required": "Le mot de passe est requis",
+  "login_failed": "Échec de la connexion",
+  
+  "already_have_account": "Vous avez déjà un compte ?",
+  "create_account": "Créer un compte",
+  "password_too_short": "Mot de passe trop court",
+  "passwords_not_match": "Les mots de passe ne correspondent pas, veuillez réessayer",
+  "reenter_new_password": "CONFIRMER LE MOT DE PASSE",
+  "reenter_password_placeholder": "Confirmer le mot de passe",
+  "registration_failed": "Échec de l'inscription"
+}
