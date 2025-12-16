@@ -1,0 +1,24 @@
+{
+  "register_new_account": "Register a new account?",
+  "sign_up": "Sign Up",
+  "sign_in": "Sign in",
+  "email": "EMAIL",
+  "email_placeholder": "E - Mail",
+  "password": "PASSWORD",
+  "password_placeholder": "Password",
+  "forgot_password": "Forgot password",
+  "sign_up_with": "Sign up with",
+
+  "email_required": "Email is required",
+  "invalid_email": "Invalid email",
+  "password_required": "Password is required",
+  "login_failed": "Login failed",
+
+  "already_have_account": "Already have an account?",
+  "create_account": "Create account",
+  "password_too_short": "Password too short",
+  "passwords_not_match": "Password does not match please try again",
+  "reenter_new_password": "RE - ENTER NEW PASSWORD",
+  "reenter_password_placeholder": "Re-enter new password",
+  "registration_failed": "Registration failed"
+}
